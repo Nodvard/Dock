@@ -6,7 +6,7 @@
 
 Self-hosted, source available (PolyForm Noncommercial), free for personal use
 
-[Deutsch](README.md) · [Getting started](#getting-started) · [Documentation](https://github.com/nodvard/deck/blob/main/docs/en/dock/README.md) · [Moving from Portainer](#moving-from-portainer) · [Discord](https://discord.gg/gTTs7qMabt)
+[Deutsch](README.md) · [Getting started](#getting-started) · [Documentation](https://github.com/nodvard/deck/blob/main/docs/en/dock/README.md) · [Nodvard Scripts](https://nodvard.com/en/scripts/) · [Importing existing stacks](#importing-existing-stacks) · [Discord](https://discord.gg/gTTs7qMabt)
 
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 ![Status: Beta](https://img.shields.io/badge/Status-Beta-orange)
@@ -147,7 +147,9 @@ a Nodvard Deck, because that holds data of modules Dock does not know.
 > **Known in this beta:** If the title or sign-in page still says "Nodvard Deck", an older beta saved that name:
 > change it under Einstellungen → Darstellung (Settings → Appearance).
 
-## Moving from Portainer
+**On Proxmox:** Dock also runs on a Docker host inside Proxmox. The guide [Docker on Proxmox](https://nodvard.com/en/docker-on-proxmox.html) and the catalog [Nodvard Scripts](https://nodvard.com/en/scripts/) with installers for Proxmox fit that
+
+## Importing existing stacks
 
 1. **Run both side by side:** set up Nodvard Dock while Portainer keeps running. Nodvard Dock changes nothing unless
    you trigger it, and once set up it shows all containers, including the ones from Portainer.
