@@ -6,7 +6,7 @@
 
 Self-hosted, Quelltext einsehbar (PolyForm Noncommercial), kostenlos für private Nutzung
 
-[English](README.en.md) · [Loslegen](#loslegen) · [Dokumentation](https://github.com/nodvard/deck/blob/main/docs/dock/README.md) · [Umsteigen von Portainer](#umsteigen-von-portainer) · [Discord](https://discord.gg/gTTs7qMabt)
+[English](README.en.md) · [Loslegen](#loslegen) · [Dokumentation](https://github.com/nodvard/deck/blob/main/docs/dock/README.md) · [Nodvard Scripts](https://nodvard.com/scripts/) · [Vorhandene Stacks übernehmen](#vorhandene-stacks-übernehmen) · [Discord](https://discord.gg/gTTs7qMabt)
 
 [![Lizenz: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/Lizenz-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 ![Status: Beta](https://img.shields.io/badge/Status-Beta-orange)
@@ -147,7 +147,9 @@ Nodvard Deck kann es nicht übernehmen, weil darin Daten von Modulen liegen, die
 > **Bekannt in dieser Beta:** Steht in Titel oder Anmeldung noch „Nodvard Deck“, ist der Name aus einer älteren Beta
 > gespeichert: unter Einstellungen → Darstellung ändern.
 
-## Umsteigen von Portainer
+**Auf Proxmox:** Dock läuft auch auf einem Docker-Host in Proxmox. Dazu passen die Anleitung [Docker auf Proxmox](https://nodvard.com/docker-auf-proxmox.html) und der Katalog [Nodvard Scripts](https://nodvard.com/scripts/) mit Installern für Proxmox
+
+## Vorhandene Stacks übernehmen
 
 1. **Nebeneinander starten:** Nodvard Dock einrichten, Portainer läuft weiter. Nodvard Dock ändert nichts, solange du
    nichts auslöst, und zeigt nach dem Einrichten alle Container, auch die aus Portainer.
