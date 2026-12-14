@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an idea or improvement
+description: Suggest an idea or improvement for Nodvard Dock
 labels: [enhancement]
 body:
   - type: textarea

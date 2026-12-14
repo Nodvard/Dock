@@ -1,11 +1,11 @@
 name: Bug report
-description: Something does not work as expected
+description: Something does not work as expected in Nodvard Dock
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting! Please **do not** post security issues here — see SECURITY.md.
+        Please report security issues privately: https://github.com/nodvard/dock/security/advisories/new.
         Remove passwords, tokens and internal addresses from logs before posting.
   - type: textarea
     id: what
@@ -28,7 +28,7 @@ body:
     id: version
     attributes:
       label: Nodvard Dock version
-      description: The image tag you use, or the "version" field of /api/v1/health.
+      description: The Dock image tag you use, or the "version" field of /api/v1/health.
     validations:
       required: true
   - type: dropdown
@@ -42,10 +42,10 @@ body:
     validations:
       required: true
   - type: input
-    id: extension
+    id: area
     attributes:
-      label: Affected extension
-      placeholder: e.g. Proxmox VE, Docker, core
+      label: Affected area
+      placeholder: e.g. containers, stacks, SSH connection or sign-in
   - type: textarea
     id: logs
     attributes:

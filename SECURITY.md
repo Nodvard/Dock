@@ -1,41 +1,31 @@
 # Security Policy
 
-Nodvard Dock manages servers, VMs and containers and stores access credentials, so we take
-security reports seriously.
+Nodvard Dock manages Docker hosts over SSH and stores access credentials.
 
 ## Reporting a vulnerability
 
 **Please do not open a public issue for security problems.**
 
-Report vulnerabilities privately through GitHub's private vulnerability reporting for this
-repository: [Report a vulnerability](https://github.com/nodvard/dock/security/advisories/new)
-(tab **Security → Report a vulnerability**), or by e-mail to **kontakt@nodvard.com**.
+Report vulnerabilities privately through GitHub's private vulnerability reporting for
+[nodvard/dock](https://github.com/nodvard/dock/security/advisories/new),
+or by e-mail to **kontakt@nodvard.com**.
 
 Please include:
 
-- the affected version or commit,
+- the affected Nodvard Dock version (image tag or the `version` field of `/api/v1/health`),
 - a description of the issue and its impact,
-- steps to reproduce or a proof of concept,
-- if possible, a suggested fix.
-
-You will get a first response within **7 days**. We will keep you informed while we work on
-a fix and credit you in the release notes if you wish.
+- steps to reproduce,
+- relevant logs with passwords, tokens and internal addresses removed.
 
 ## Supported versions
 
-Nodvard Dock is in beta. Security fixes are made for the **latest release only**.
+Nodvard Dock is in beta. Only the latest Nodvard Dock release is maintained.
+Older Dock releases are not maintained.
 
-| Version | Supported |
-|---|---|
-| latest release | ✅ |
-| older releases | ❌ |
+## Notes for operators
 
-## Hardening notes for operators
-
-- Do not expose Nodvard Dock directly to the internet. Put it behind a VPN (e.g. WireGuard,
-  Tailscale) or a reverse proxy with HTTPS. Behind a proxy, enter only the proxy's own address as a
-  trusted proxy (see [docs/en/REVERSE-PROXY.md](https://github.com/nodvard/deck/blob/main/docs/en/REVERSE-PROXY.md)).
+- Do not expose Nodvard Dock directly to the internet. Use a VPN or a reverse proxy with HTTPS.
+- Behind a proxy, enter only the proxy's own address as a trusted proxy.
 - Enable two-factor login for every account.
-- Give Nodvard Dock's Proxmox API token and SSH users only the rights they need
-  (see [docs/en/PROXMOX-TOKEN.md](https://github.com/nodvard/deck/blob/main/docs/en/PROXMOX-TOKEN.md)).
-- Back up the data volume — it contains the encrypted secrets vault and its key.
+- Give Nodvard Dock's SSH users only the rights needed for the selected Docker operations.
+- Back up the data volume. It contains the credentials vault and its key.
